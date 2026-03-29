@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tasty Beans Coffee</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <span class="logo-icon">☕</span>
+        <span class="logo-text">Tasty Beans</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Our Coffees</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#shop" class="nav-cta">Order Now</a>
+      <button class="hamburger" id="hamburger">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="hero-tagline">Small batch. Big flavor.</p>
+      <h1 class="hero-title">Coffee That<br />Wakes Your Soul</h1>
+      <p class="hero-sub">Ethically sourced single-origin beans, roasted fresh in small batches and delivered straight to your door.</p>
+      <div class="hero-buttons">
+        <a href="#shop" class="btn btn-primary">Shop Beans</a>
+        <a href="#menu" class="btn btn-secondary">See Menu</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="coffee-visual">
+        <div class="coffee-cup">
+          <div class="cup-body">
+            <div class="steam s1"></div>
+            <div class="steam s2"></div>
+            <div class="steam s3"></div>
+          </div>
+          <div class="cup-saucer"></div>
+        </div>
+        <div class="beans-scatter">
+          <div class="bean b1"></div>
+          <div class="bean b2"></div>
+          <div class="bean b3"></div>
+          <div class="bean b4"></div>
+          <div class="bean b5"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Strip -->
+  <section class="features">
+    <div class="container">
+      <div class="feature">
+        <span class="feat-icon">🌱</span>
+        <h3>Ethically Sourced</h3>
+        <p>Direct-trade relationships with farmers across 12 countries</p>
+      </div>
+      <div class="feature">
+        <span class="feat-icon">🔥</span>
+        <h3>Fresh Roasted</h3>
+        <p>Roasted to order and shipped within 24 hours of roasting</p>
+      </div>
+      <div class="feature">
+        <span class="feat-icon">📦</span>
+        <h3>Free Shipping</h3>
+        <p>Free delivery on all orders over $40 — no code needed</p>
+      </div>
+      <div class="feature">
+        <span class="feat-icon">♻️</span>
+        <h3>Eco Packaging</h3>
+        <p>100% compostable bags and recycled shipping materials</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu / Coffees -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Our Coffees</p>
+        <h2>Find Your Perfect Cup</h2>
+        <p class="section-sub">From bright fruity naturals to rich chocolatey espressos — we have something for every palate.</p>
+      </div>
+      <div class="filter-tabs">
+        <button class="tab active" data-filter="all">All</button>
+        <button class="tab" data-filter="light">Light Roast</button>
+        <button class="tab" data-filter="medium">Medium Roast</button>
+        <button class="tab" data-filter="dark">Dark Roast</button>
+        <button class="tab" data-filter="blend">Blends</button>
+      </div>
+      <div class="coffee-grid" id="coffeeGrid">
+        <div class="coffee-card" data-category="light">
+          <div class="card-badge">New</div>
+          <div class="card-image light-bg">
+            <span class="card-emoji">🫐</span>
+          </div>
+          <div class="card-body">
+            <div class="card-origin">Ethiopia · Yirgacheffe</div>
+            <h3>Blueberry Dreams</h3>
+            <p>Vibrant blueberry and jasmine notes with a silky, tea-like body. Perfect pour-over.</p>
+            <div class="card-footer">
+              <div class="flavor-tags">
+                <span>Blueberry</span><span>Jasmine</span><span>Honey</span>
+              </div>
+              <div class="card-price-row">
+                <span class="price">$18.00</span>
+                <button class="add-btn">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="coffee-card" data-category="medium">
+          <div class="card-image medium-bg">
+            <span class="card-emoji">🍫</span>
+          </div>
+          <div class="card-body">
+            <div class="card-origin">Colombia · Huila</div>
+            <h3>Chocolate River</h3>
+            <p>Classic Colombian sweetness with notes of dark chocolate, caramel, and red apple.</p>
+            <div class="card-footer">
+              <div class="flavor-tags">
+                <span>Chocolate</span><span>Caramel</span><span>Apple</span>
+              </div>
+              <div class="card-price-row">
+                <span class="price">$16.00</span>
+                <button class="add-btn">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="coffee-card" data-category="dark">
+          <div class="card-badge">Best Seller</div>
+          <div class="card-image dark-bg">
+            <span class="card-emoji">🌋</span>
+          </div>
+          <div class="card-body">
+            <div class="card-origin">Sumatra · Mandheling</div>
+            <h3>Midnight Fog</h3>
+            <p>Bold, earthy and complex. Deep cedar, tobacco, and dark cocoa with a lingering finish.</p>
+            <div class="card-footer">
+              <div class="flavor-tags">
+                <span>Cedar</span><span>Tobacco</span><span>Dark Cocoa</span>
+              </div>
+              <div class="card-price-row">
+                <span class="price">$17.00</span>
+                <button class="add-btn">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="coffee-card" data-category="medium">
+          <div class="card-image medium2-bg">
+            <span class="card-emoji">🍊</span>
+          </div>
+          <div class="card-body">
+            <div class="card-origin">Kenya · Nyeri</div>
+            <h3>Sunrise Safari</h3>
+            <p>Bright and juicy with a sparkling acidity. Blackcurrant, orange zest, and brown sugar.</p>
+            <div class="card-footer">
+              <div class="flavor-tags">
+                <span>Blackcurrant</span><span>Orange</span><span>Brown Sugar</span>
+              </div>
+              <div class="card-price-row">
+                <span class="price">$19.00</span>
+                <button class="add-btn">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="coffee-card" data-category="light">
+          <div class="card-image light2-bg">
+            <span class="card-emoji">🍑</span>
+          </div>
+          <div class="card-body">
+            <div class="card-origin">Guatemala · Antigua</div>
+            <h3>Peach Blossom</h3>
+            <p>Delicate and floral with stone fruit sweetness. White peach, apricot, and vanilla cream.</p>
+            <div class="card-footer">
+              <div class="flavor-tags">
+                <span>Peach</span><span>Apricot</span><span>Vanilla</span>
+              </div>
+              <div class="card-price-row">
+                <span class="price">$20.00</span>
+                <button class="add-btn">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="coffee-card" data-category="blend">
+          <div class="card-badge">Fan Favorite</div>
+          <div class="card-image blend-bg">
+            <span class="card-emoji">⭐</span>
+          </div>
+          <div class="card-body">
+            <div class="card-origin">House Blend · 3 Origins</div>
+            <h3>Morning Glory</h3>
+            <p>Our signature all-day blend — smooth, balanced, and endlessly drinkable. Works in any brew method.</p>
+            <div class="card-footer">
+              <div class="flavor-tags">
+                <span>Walnut</span><span>Milk Chocolate</span><span>Toffee</span>
+              </div>
+              <div class="card-price-row">
+                <span class="price">$15.00</span>
+                <button class="add-btn">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <div class="about-visual">
+        <div class="about-image-block">
+          <div class="about-img-placeholder">
+            <span>☕</span>
+            <p>Est. 2018</p>
+          </div>
+          <div class="about-stat-card">
+            <strong>12+</strong>
+            <span>Countries sourced from</span>
+          </div>
+          <div class="about-stat-card stat2">
+            <strong>50k+</strong>
+            <span>Happy customers</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-text">
+        <p class="section-label">Our Story</p>
+        <h2>Born From a Love of Great Coffee</h2>
+        <p>Tasty Beans started in a tiny roastery in Portland, Oregon in 2018. Our founder, Maya Chen, quit her tech job after a trip to Ethiopia changed her relationship with coffee forever.</p>
+        <p>Today we work directly with farmers in 12 countries, paying above Fair Trade prices and investing in community programs. Every bag you buy helps fund clean water projects and education in the communities that grow your beans.</p>
+        <div class="about-values">
+          <div class="value-item">
+            <span class="value-check">✓</span>
+            <span>Direct-trade with verified farms</span>
+          </div>
+          <div class="value-item">
+            <span class="value-check">✓</span>
+            <span>Carbon-neutral roasting since 2022</span>
+          </div>
+          <div class="value-item">
+            <span class="value-check">✓</span>
+            <span>B-Corp certified business</span>
+          </div>
+          <div class="value-item">
+            <span class="value-check">✓</span>
+            <span>1% of revenue to reforestation</span>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn-primary">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shop / Subscription -->
+  <section class="shop" id="shop">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Subscribe & Save</p>
+        <h2>Never Run Out of Good Coffee</h2>
+        <p class="section-sub">Join thousands of coffee lovers who get fresh-roasted beans delivered on their schedule.</p>
+      </div>
+      <div class="plans-grid">
+        <div class="plan-card">
+          <h3>Taster</h3>
+          <div class="plan-price"><span class="plan-amt">$14</span><span class="plan-per">/mo</span></div>
+          <p>250g of a rotating single origin, chosen by our head roaster.</p>
+          <ul class="plan-features">
+            <li>✓ 250g bag monthly</li>
+            <li>✓ Tasting notes card</li>
+            <li>✓ Free shipping</li>
+            <li>✓ Pause or cancel anytime</li>
+          </ul>
+          <button class="btn btn-secondary full-width">Choose Taster</button>
+        </div>
+        <div class="plan-card plan-popular">
+          <div class="popular-badge">Most Popular</div>
+          <h3>Explorer</h3>
+          <div class="plan-price"><span class="plan-amt">$26</span><span class="plan-per">/mo</span></div>
+          <p>Two 250g bags — one espresso, one filter. Perfect variety.</p>
+          <ul class="plan-features">
+            <li>✓ 2 × 250g bags monthly</li>
+            <li>✓ Choose grind or whole bean</li>
+            <li>✓ Tasting notes + brew guides</li>
+            <li>✓ 10% off all single orders</li>
+            <li>✓ Free shipping</li>
+          </ul>
+          <button class="btn btn-primary full-width">Choose Explorer</button>
+        </div>
+        <div class="plan-card">
+          <h3>Devotee</h3>
+          <div class="plan-price"><span class="plan-amt">$48</span><span class="plan-per">/mo</span></div>
+          <p>Four bags, full customization, early access to new releases.</p>
+          <ul class="plan-features">
+            <li>✓ 4 × 250g bags monthly</li>
+            <li>✓ Full curation control</li>
+            <li>✓ Early access to new lots</li>
+            <li>✓ 15% off all single orders</li>
+            <li>✓ Priority roasting</li>
+          </ul>
+          <button class="btn btn-secondary full-width">Choose Devotee</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Reviews</p>
+        <h2>What Our Customers Say</h2>
+      </div>
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Blueberry Dreams genuinely changed my morning routine. I've tried dozens of specialty roasters and this is the best light roast I've ever had. Full stop."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">JM</div>
+            <div>
+              <strong>Jamie M.</strong>
+              <span>Portland, OR</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"I love that I can actually trace where my beans come from. The tasting notes are spot-on every time and the subscription is the most painless I've used."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">SR</div>
+            <div>
+              <strong>Sara R.</strong>
+              <span>Austin, TX</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Morning Glory is my everyday driver. Consistent, delicious, and never boring. My office switched the whole team to Tasty Beans after I brought in a bag."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">DL</div>
+            <div>
+              <strong>David L.</strong>
+              <span>Chicago, IL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <p class="section-label">Contact Us</p>
+        <h2>We'd Love to Hear From You</h2>
+        <p>Questions about an order, wholesale inquiries, or just want to talk coffee? We're here.</p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <div>
+              <strong>Visit Our Roastery</strong>
+              <span>1247 SE Morrison St, Portland, OR 97214</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📧</span>
+            <div>
+              <strong>Email Us</strong>
+              <span>hello@tastybeans.coffee</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📞</span>
+            <div>
+              <strong>Call Us</strong>
+              <span>(503) 555-0188 · Mon–Fri 9am–5pm PST</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-wrap">
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name</label>
+              <input type="text" id="firstName" placeholder="Maya" required />
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name</label>
+              <input type="text" id="lastName" placeholder="Chen" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="maya@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <select id="subject">
+              <option>Order Question</option>
+              <option>Wholesale Inquiry</option>
+              <option>Subscription Help</option>
+              <option>General Feedback</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="4" placeholder="Tell us what's on your mind..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">Send Message</button>
+          <div class="form-success" id="formSuccess">Thanks! We'll be in touch within 1 business day.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <span class="logo-icon">☕</span>
+          <span class="logo-text">Tasty Beans</span>
+        </div>
+        <p>Small batch coffee roasted with care in Portland, OR. Shipped fresh to your door.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">📸</a>
+          <a href="#" aria-label="Twitter">🐦</a>
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="#" aria-label="YouTube">▶️</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#">All Coffees</a></li>
+          <li><a href="#">Light Roasts</a></li>
+          <li><a href="#">Medium Roasts</a></li>
+          <li><a href="#">Dark Roasts</a></li>
+          <li><a href="#">Subscriptions</a></li>
+          <li><a href="#">Gift Cards</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="#">Brew Guides</a></li>
+          <li><a href="#">Tasting Notes</a></li>
+          <li><a href="#">Farm Stories</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Wholesale</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Tasty Beans Coffee. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Refund Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
